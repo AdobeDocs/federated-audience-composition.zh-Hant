@@ -241,7 +241,7 @@ ht-degree: 37%
 >
 >如果您有多個入站轉變，您必須先從下拉式清單中選取&#x200B;**主要集**。
 
-新增&#x200B;**重複資料刪除**&#x200B;活動後，您可以選擇用來識別重複專案的欄位。 選取&#x200B;**新增屬性**&#x200B;以識別可能發生重複專案的欄位。
+新增&#x200B;**重複資料刪除**&#x200B;活動後，您可以選擇用來識別重複專案的欄位。 Select **新增屬性**&#x200B;以識別可能發生重複專案的欄位。
 
 ![](./assets/activities/deduplication.png)
 
@@ -376,7 +376,7 @@ ht-degree: 37%
 
 >[!ENDTABS]
 
-您也可以篩選已調解的資料。 選取&#x200B;**建立篩選器**，以使用查詢Modeler建立自訂條件。 如需有關使用「查詢Modeler」的詳細資訊，請閱讀[查詢Modeler概觀](../query/home.md)
+您也可以篩選已調解的資料。 Select **使用查詢Modeler建立篩選器**&#x200B;以建立自訂條件。 如需有關使用「查詢Modeler」的詳細資訊，請閱讀[查詢Modeler概觀](../query/home.md)
 
 +++
 
@@ -422,7 +422,7 @@ ht-degree: 37%
 
 ![](./assets/activities/save-audience.png){zoomable="yes" width="30%"}
 
-現在，您可以指定對應以選取要將哪些欄位傳輸至新建立的對象。 選取&#x200B;**新增對象對應**&#x200B;並選擇來源和目標對象欄位，視需要重複多次。
+現在，您可以指定對應以選取要將哪些欄位傳輸至新建立的對象。 Select **新增對象對應**&#x200B;並選擇來源和目標對象欄位，視需要重複多次。
 
 新增對應後，您可以選取主要身分和名稱空間，以識別資料庫中的目標設定檔。 主要身分欄位用於識別設定檔，而身分名稱空間會作為識別身分的金鑰。
 
@@ -529,7 +529,7 @@ ht-degree: 37%
 
 ![選取的資料集區段已反白顯示。](/help/compositions/assets/activities/enrich-fields/select-dataset-standard.png){width="300" zoomable="yes"}
 
-選取資料集後，您可以看到用於識別資料庫中設定檔的主要身分欄位。 不過，您需要對應主要和必要欄位。 選取&#x200B;**[!UICONTROL 新增欄位]**，並為要對應的每個屬性指定&#x200B;**[!UICONTROL Source]**&#x200B;欄位（外部資料）和&#x200B;**[!UICONTROL 目的地]**&#x200B;欄位（結構描述欄位）。
+選取資料集後，您可以看到用於識別資料庫中設定檔的主要身分欄位。 不過，您需要對應主要和必要欄位。 Select **[!UICONTROL 新增欄位]**，並為您要對應的每個屬性指定&#x200B;**[!UICONTROL Source]**&#x200B;欄位（外部資料）和&#x200B;**[!UICONTROL 目的地]**&#x200B;欄位（結構描述欄位）。
 
 ![新增欄位按鈕和欄位對應區段會反白顯示。](/help/compositions/assets/activities/enrich-fields/specify-mapping-standard.png){width="300" zoomable="yes"}
 
@@ -550,7 +550,7 @@ ht-degree: 37%
 
 ![選取的資料集區段已反白顯示。](/help/compositions/assets/activities/enrich-fields/select-dataset-relational.png){width="300" zoomable="yes"}
 
-選取資料集後，您可以檢視資料庫的主要索引鍵和版本描述項。  不過，您需要對應主索引鍵和必要欄位。 選取&#x200B;**[!UICONTROL 新增欄位]s**，並為您要對應的每個屬性指定&#x200B;**[!UICONTROL Source]**&#x200B;欄位（外部資料）和&#x200B;**[!UICONTROL 目的地]**&#x200B;欄位（結構描述欄位）。
+選取資料集後，您可以檢視資料庫的主要索引鍵和版本描述項。  不過，您需要對應主索引鍵和必要欄位。 Select **[!UICONTROL 新增欄位]s**，並為您要對應的每個屬性指定&#x200B;**[!UICONTROL Source]**&#x200B;欄位（外部資料）和&#x200B;**[!UICONTROL 目的地]**&#x200B;欄位（結構描述欄位）。
 
 ![新增欄位按鈕和欄位對應區段會反白顯示。](/help/compositions/assets/activities/enrich-fields/specify-mapping-relational.png){width="300" zoomable="yes"}
 
@@ -619,7 +619,7 @@ ht-degree: 37%
 >
 >在執行構成之前，請確定已按照您希望分割執行的順序排列子集。
 
-將&#x200B;**分割**&#x200B;活動新增至您的組合後，您現在可以決定如何細分您的對象。 選取&#x200B;**新增區段**&#x200B;以建立不同的分支路徑。
+將&#x200B;**分割**&#x200B;活動新增至您的組合後，您現在可以決定如何細分您的對象。 Select **新增區段**&#x200B;以建立不同的分支路徑。
 
 您現在可以提供每個子路徑的詳細資訊。 您可以為子路徑命名並指定篩選條件。 若要建立篩選條件，請選取&#x200B;**建立篩選器**，並使用查詢Modeler設定篩選規則。 如需有關使用「查詢Modeler」的詳細資訊，請閱讀[查詢Modeler概觀](../query/home.md)。
 
