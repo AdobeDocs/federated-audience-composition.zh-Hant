@@ -7,9 +7,9 @@ TQID: https://experienceleague.adobe.com/hyCx0law7owYRhatvfX4o9OJQkd0pYEaj47iLi5
 product_v2:
   - id: d0a3eab4-7b10-4d96-a71e-6c0f8e7b7c87
     internal-label: CX Enterprise
-source-git-commit: 062f7f55aafbbe5999c1a0d31ddea542f9b4b75d
+source-git-commit: 77c68f4582cea830886d74a9834a73690a7f377e
 workflow-type: tm+mt
-source-wordcount: '5480'
+source-wordcount: '5559'
 ht-degree: 37%
 ---
 # 活動概觀
@@ -427,6 +427,8 @@ ht-degree: 37%
 新增對應後，您可以選取主要身分和名稱空間，以識別資料庫中的目標設定檔。 主要身分欄位用於識別設定檔，而身分名稱空間會作為識別身分的金鑰。
 
 此外，您可以設定對象的資料有效期。 資料到期日決定對象會籍到期的天數。 資料到期日可介於1到3650天（10年）之間。 預設情況下，此值設定為30。
+
+儲存對象後，您可以使用外部對象API來更新外部對象的屬性，包括延長其資料到期日。 延長到期日，以便在目前的到期日之後保留對象資料。 如需詳細資訊，請參閱[更新外部對象](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/segmentation/api/external-audiences#update-audience)以及[延長外部對象的資料有效期](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/segmentation/api/external-audiences#extend-data-expiration)。
 
 +++
 
