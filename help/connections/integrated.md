@@ -16,9 +16,9 @@ topic_v2:
     internal-label: Security
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: d0741e5bb922248bab2ef137570b34c1a2d8b16d
+source-git-commit: 10dcdd07bea2a69db4f2413faa7979d3c58de318
 workflow-type: tm+mt
-source-wordcount: '4385'
+source-wordcount: '4460'
 ht-degree: 7%
 ---
 # 在Experience Platform UI中建立連線
@@ -71,7 +71,7 @@ Experience Platform同盟對象構成可讓您從協力廠商資料倉儲建立�
 
 若要建立連線，請在&#x200B;**[!UICONTROL 連線]**&#x200B;區段中選取&#x200B;**[!UICONTROL 來源]**。
 
-「來源」目錄隨即顯示。 選取&#x200B;**[!UICONTROL 同盟資料]**&#x200B;以檢視貴組織可用的同盟資料庫清單。
+「來源」目錄隨即顯示。 Select **[!UICONTROL 同盟資料]**，以檢視貴組織可用的同盟資料庫清單。
 
 ![來源目錄中的Federated Data區段已反白顯示。](/help/connections/assets/integrated/federated-data-sources.png)
 
@@ -127,7 +127,7 @@ Experience Platform同盟對象構成可讓您從協力廠商資料倉儲建立�
 | 帳戶 | Azure應用程式註冊的應用程式識別碼（**使用者端識別碼**）。 |
 | 密碼 | Azure應用程式的&#x200B;**使用者端密碼**&#x200B;值。 |
 | 資料庫 | 資料庫的名稱。 若在伺服器名稱中指定此專案，此欄位可保留空白。 |
-| 選項 | 連線的其他選項。 對於Azure Synapse Analytics，您可以指定聯結器支援的驗證型別。 目前，同盟對象構成支援`ActiveDirectoryMSI`。 如需連線字串的詳細資訊，請參閱Microsoft檔案[&#128279;](https://learn.microsoft.com/en-us/sql/connect/odbc/using-azure-active-directory?view=sql-server-ver15#example-connection-strings){target="_blank"}中的連線字串範例區段。 |
+| 選項 | 連線的其他選項。 對於Azure Synapse Analytics，您可以指定聯結器支援的驗證型別。 目前，同盟對象構成支援`ActiveDirectoryMSI`。 如需連線字串的詳細資訊，請參閱Microsoft檔案](https://learn.microsoft.com/en-us/sql/connect/odbc/using-azure-active-directory?view=sql-server-ver15#example-connection-strings){target="_blank"}中的[連線字串範例區段。 |
 
 或者，您也可以使用服務主體驗證，安全地設定您的Azure Synapse Analytics連線。 您應該使用服務主體驗證來進行生產等級的整合以及自動化案例。
 
@@ -143,7 +143,7 @@ Experience Platform同盟對象構成可讓您從協力廠商資料倉儲建立�
 
 +++
 
-在Azure入口網站中，您必須先建立新的應用程式註冊。 在為應用程式指定唯一名稱后，選取&#x200B;**註冊**。 **總覽**&#x200B;頁面隨即顯示。 請務必記下&#x200B;**應用程式（使用者端） ID**&#x200B;和&#x200B;**目錄（租使用者） ID**&#x200B;值。
+在Azure入口網站中，您必須先建立新的應用程式註冊。 為應用程式指定唯一名稱后，Select **註冊**。 **總覽**&#x200B;頁面隨即顯示。 請務必記下&#x200B;**應用程式（使用者端） ID**&#x200B;和&#x200B;**目錄（租使用者） ID**&#x200B;值。
 
 ![總覽頁面中的應用程式（使用者端） ID已反白顯示。](/help/connections/assets/home/azure-client-id.png)
 
@@ -182,7 +182,7 @@ Experience Platform同盟對象構成可讓您從協力廠商資料倉儲建立�
 | 欄位 | 說明 |
 | ----- | ----------- |
 | 伺服器 | DataBricks伺服器的名稱。 |
-| 密碼 | DataBricks伺服器的存取權杖。 如需有關這個值的詳細資訊，請閱讀有關個人存取權杖[&#128279;](https://docs.databricks.com/aws/en/dev-tools/auth/pat){target="_blank"}的DataBricks檔案。 |
+| 密碼 | DataBricks伺服器的存取權杖。 如需有關這個值的詳細資訊，請閱讀有關個人存取權杖](https://docs.databricks.com/aws/en/dev-tools/auth/pat){target="_blank"}的[DataBricks檔案。 |
 
 如果您選取&#x200B;**[!UICONTROL OAuth2驗證代碼]**，您可以新增下列詳細資料：
 
@@ -205,8 +205,8 @@ Experience Platform同盟對象構成可讓您從協力廠商資料倉儲建立�
 
 | 欄位 | 說明 |
 | ----- | ----------- |
-| HTTP 路徑 | 叢集或倉儲的路徑。 如需有關路徑的詳細資訊，請閱讀有關連線詳細資料[&#128279;](https://docs.databricks.com/aws/en/integrations/compute-details){target="_blank"}的DataBricks檔案。 |
-| 目錄 | DataBricks目錄的名稱。 如需有關DataBricks中目錄的詳細資訊，請閱讀有關目錄[&#128279;](https://docs.databricks.com/aws/en/catalogs/){target="_blank"}的DataBricks檔案 |
+| HTTP 路徑 | 叢集或倉儲的路徑。 如需有關路徑的詳細資訊，請閱讀有關連線詳細資料](https://docs.databricks.com/aws/en/integrations/compute-details){target="_blank"}的[DataBricks檔案。 |
+| 目錄 | DataBricks目錄的名稱。 如需有關DataBricks中目錄的詳細資訊，請閱讀有關目錄](https://docs.databricks.com/aws/en/catalogs/){target="_blank"}的[DataBricks檔案 |
 | 工作結構描述 | 用於工作表的資料庫綱要名稱。 <br/><br/>**注意：**&#x200B;只要您擁有連線至此結構描述所需的許可權，就可以使用資料庫中的&#x200B;**any**&#x200B;結構描述，包括用於暫時資料處理的結構描述。 但是，當使用相同資料庫連線多個沙箱時，**必須**&#x200B;使用不同的工作結構描述。 |
 | 選項 | 連線的其他選項。 下表列出可用的選項。 |
 
@@ -229,6 +229,7 @@ Experience Platform同盟對象構成可讓您從協力廠商資料倉儲建立�
 | 欄位 | 說明 |
 | ----- | ----------- |
 | 服務帳戶 | 您的服務帳戶的電子郵件地址。 如需詳細資訊，請參閱[Google雲端服務帳戶檔案](https://cloud.google.com/iam/docs/service-accounts-create){target="_blank"}。 |
+| 金鑰檔案路徑 | 貼上從Google Cloud下載的Google Cloud服務帳戶金鑰檔案的完整JSON內容。 包含整個JSON物件，從左大括弧(`{`)到右大括弧(`}`)。<br><br>**重要：** **金鑰檔案路徑**&#x200B;欄位必須是服務帳戶金鑰檔案的完整JSON內容，而不是檔案路徑。 請勿輸入檔案路徑、部分JSON內容或金鑰檔案的修改版本。 |
 
 如果您選取&#x200B;**[!UICONTROL OAuth2授權代碼]**，您可以新增下列登入資訊：
 
@@ -242,7 +243,7 @@ Experience Platform同盟對象構成可讓您從協力廠商資料倉儲建立�
 | 使用者端密碼 | 來自您Google BigQuery專案的使用者端密碼。 此欄位的作用就像專案的密碼。 |
 | 存取範圍 | 預先填入的資訊會列出您的Google雲端資源中OAuth權杖獲授權的範圍。 |
 
-選取&#x200B;**[!UICONTROL 登入]**&#x200B;以完成您的驗證。
+Select **[!UICONTROL 登入]**&#x200B;以完成您的驗證。
 
 若您選取&#x200B;**[!UICONTROL WIF]**，您就不&#x200B;**需要**&#x200B;提供任何登入資訊。 不過，您&#x200B;**必須**&#x200B;將使用者端程式庫組態新增為&#x200B;**[!UICONTROL 組態檔路徑]**。 如需使用者端程式庫組態的詳細資訊，請閱讀[Google BigQuery （工作負荷識別同盟）組態區段](#wif-configuration)。
 
@@ -278,8 +279,8 @@ Experience Platform同盟對象構成可讓您從協力廠商資料倉儲建立�
 | 欄位 | 說明 |
 | ----- | ----------- |
 | 伺服器 | Microsoft光纖伺服器的URL。 |
-| 應用程式ID | Microsoft光纖的應用程式ID。 如需應用程式ID的詳細資訊，請參閱應用程式設定[&#128279;](https://learn.microsoft.com/en-us/fabric/workload-development-kit/create-entra-id-app){target="_blank"}的Microsoft Fabric檔案。 |
-| 用戶端密碼 | 應用程式的使用者端密碼。 如需有關使用者端密碼的詳細資訊，請參閱應用程式設定[&#128279;](https://learn.microsoft.com/en-us/fabric/workload-development-kit/create-entra-id-app#step-8-generate-a-secret-for-your-application){target="_blank"}的Microsoft光纖檔案。 |
+| 應用程式ID | Microsoft光纖的應用程式ID。 如需應用程式ID的詳細資訊，請參閱應用程式設定](https://learn.microsoft.com/en-us/fabric/workload-development-kit/create-entra-id-app){target="_blank"}的[Microsoft Fabric檔案。 |
+| 用戶端密碼 | 應用程式的使用者端密碼。 如需有關使用者端密碼的詳細資訊，請參閱應用程式設定](https://learn.microsoft.com/en-us/fabric/workload-development-kit/create-entra-id-app#step-8-generate-a-secret-for-your-application){target="_blank"}的[Microsoft光纖檔案。 |
 | 選項 | 連線的其他選項。 下表列出可用的選項。 |
 
 對於Microsoft Fabric，您可以設定下列其他選項：
@@ -339,7 +340,7 @@ Experience Platform同盟對象構成可讓您從協力廠商資料倉儲建立�
 | 用戶端 ID | 來自您Snowflake專案的使用者端ID。 此欄位的作用就像專案的使用者名稱。 |
 | 使用者端密碼 | 您Snowflake專案的使用者端密碼。 此欄位的作用就像專案的密碼。 |
 
-選取&#x200B;**[!UICONTROL 登入]**&#x200B;以完成您的驗證。
+Select **[!UICONTROL 登入]**&#x200B;以完成您的驗證。
 
 輸入您的登入詳細資訊後，您可以新增以下詳細資訊：
 
@@ -347,7 +348,7 @@ Experience Platform同盟對象構成可讓您從協力廠商資料倉儲建立�
 | ----- | ----------- |
 | 資料庫 | 資料庫的名稱。 若在伺服器名稱中指定此專案，此欄位可保留空白。 |
 | 工作結構描述 | 用於工作表的資料庫綱要名稱。 <br/><br/>**注意：**&#x200B;只要您擁有連線至此結構描述所需的許可權，就可以使用資料庫中的&#x200B;**any**&#x200B;結構描述，包括用於暫時資料處理的結構描述。 但是，當使用相同資料庫連線多個沙箱時，**必須**&#x200B;使用不同的工作結構描述。 |
-| 私密金鑰 | Snowflake帳戶的Base64編碼私密金鑰。 您可以產生加密或未加密的私密金鑰。 如果您使用加密的私密金鑰，則在對Experience Platform進行驗證時，也必須提供私密金鑰複雜密碼。 如需詳細資訊，請參閱[擷取Snowflake私密金鑰](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/sources/connectors/databases/snowflake)的指南。 |
+| 私密金鑰 | Snowflake帳戶的Base64編碼私密金鑰。 您可以產生加密或未加密的私密金鑰。 如果您使用加密的私密金鑰，則在對Experience Platform進行驗證時，也必須提供私密金鑰複雜密碼。 如需詳細資訊，請參閱[擷取Snowflake私密金鑰](https://experienceleague.adobe.com/en/docs/experience-platform/sources/connectors/databases/snowflake)的指南。 |
 | 私密金鑰密碼短語 | 私密金鑰複雜密碼是附加的安全性層級，在使用加密的私密金鑰進行驗證時必須使用此層級。 如果您使用未加密的私密金鑰，則不需要提供複雜密碼。 |
 | 選項 | 連線的其他選項。 下表列出可用的選項。 |
 
@@ -356,9 +357,9 @@ Experience Platform同盟對象構成可讓您從協力廠商資料倉儲建立�
 | 選項 | 說明 |
 | ------- | ----------- |
 | workschema | 用於工作表的資料庫綱要名稱。 |
-| TimeZoneName | 要使用的時區名稱。 此值代表`TIMEZONE`工作階段引數。 依預設，系統會使用系統時區。 如需時區的詳細資訊，請參閱時區[&#128279;](https://docs.snowflake.com/en/sql-reference/parameters#timezone){target="_blank"}的Snowflake檔案。 |
-| WeekStart | 您希望一週開始的日期。 此值代表`WEEK_START`工作階段引數。 如需周開始的詳細資訊，請參閱周開始引數[&#128279;](https://docs.snowflake.com/en/sql-reference/parameters#week-start){target="_blank"}的Snowflake檔案 |
-| UseCachedResult | 布林值，判斷是否將使用Snowflake的快取結果。 此值代表`USE_CACHED_RESULTS`工作階段引數。 預設情況下，此值會設為true。 如需此引數的詳細資訊，請參閱有關持續結果[&#128279;](https://docs.snowflake.com/en/user-guide/querying-persisted-results){target="_blank"}的Snowflake檔案。 |
+| TimeZoneName | 要使用的時區名稱。 此值代表`TIMEZONE`工作階段引數。 依預設，系統會使用系統時區。 如需時區的詳細資訊，請參閱時區](https://docs.snowflake.com/en/sql-reference/parameters#timezone){target="_blank"}的[Snowflake檔案。 |
+| WeekStart | 您希望一週開始的日期。 此值代表`WEEK_START`工作階段引數。 如需周開始的詳細資訊，請參閱周開始引數](https://docs.snowflake.com/en/sql-reference/parameters#week-start){target="_blank"}的[Snowflake檔案 |
+| UseCachedResult | 布林值，判斷是否將使用Snowflake的快取結果。 此值代表`USE_CACHED_RESULTS`工作階段引數。 預設情況下，此值會設為true。 如需此引數的詳細資訊，請參閱有關持續結果](https://docs.snowflake.com/en/user-guide/querying-persisted-results){target="_blank"}的[Snowflake檔案。 |
 | bulkThreads | 用於Snowflake大量載入器的執行緒數量。 新增的執行緒越多，大量載入的效能就越好。 預設情況下，此值設為1。 |
 | chunkSize | 每個大量載入器區塊的檔案大小。 與更多執行緒同時使用時，您可以改善大量載入的效能。 預設情況下，此值會設為128 MB。 如需區塊大小的詳細資訊，請閱讀有關準備資料檔案的[Snowflake檔案](https://docs.snowflake.com/en/user-guide/data-load-considerations-prepare){target="_blank"}。 |
 | StageName | 預先布建的內部預備環境名稱。 這可用於大量載入，而非建立新的臨時階段。 |
@@ -468,7 +469,7 @@ Experience Platform同盟對象構成可讓您從協力廠商資料倉儲建立�
 
 在Google Cloud Console的&#x200B;**IAM與管理員區段**&#x200B;中，建立&#x200B;**工作負載識別集區**。 這可讓您組織和管理外部身分。
 
-選取&#x200B;**新增提供者**&#x200B;以建立識別提供者。 這會透過提供提供提供者的相關中繼資料，設定Google雲端中的身分提供者與工作者身分集區之間的單向信任。
+Select **新增提供者**&#x200B;以建立身分提供者。 這會透過提供提供提供者的相關中繼資料，設定Google雲端中的身分提供者與工作者身分集區之間的單向信任。
 
 ![在Google Cloud中，[新增提供者]按鈕會醒目提示。](/help/connections/assets/home/select-add-provider.png)
 
@@ -482,11 +483,11 @@ Experience Platform同盟對象構成可讓您從協力廠商資料倉儲建立�
 | 啟用的提供者 | 決定提供者已啟用或已停用的布林值。 |
 | 屬性對應 | 要與角色比對的對應。 此資訊已存在。 |
 
-建立提供者之後，您需要建立IAM原則，讓工作負載識別集區識別模擬服務帳戶。 選取&#x200B;**授與存取權**&#x200B;以開啟授與存取權給服務帳戶對話方塊。
+建立提供者之後，您需要建立IAM原則，讓工作負載識別集區識別模擬服務帳戶。 Select **授予存取權**&#x200B;以開啟[授予存取權給服務帳戶]對話方塊。
 
-在對話方塊中，選取&#x200B;**使用服務帳戶模擬**&#x200B;授與存取權。 在&#x200B;**選取主參與者**&#x200B;區段中，您必須建立屬性對應。
+在對話方塊中，選取&#x200B;**使用服務帳戶模擬**&#x200B;授與存取權。 在&#x200B;**Select主體**&#x200B;區段中，您需要建立屬性對應。
 
-選取&#x200B;**aws_role**&#x200B;並將`arn:aws:sts::AWSAccountID:assumed-role/AWSRoleName`新增為值，以先前提供的值取代`AWSAccountID`和`AWSRoleName`。
+Select **aws_role**&#x200B;並將`arn:aws:sts::AWSAccountID:assumed-role/AWSRoleName`新增為值，以先前提供的值取代`AWSAccountID`和`AWSRoleName`。
 
 ![顯示[授與存取權]對話方塊。](/help/connections/assets/home/aws-role.png)
 
