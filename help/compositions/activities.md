@@ -7,9 +7,9 @@ TQID: https://experienceleague.adobe.com/hyCx0law7owYRhatvfX4o9OJQkd0pYEaj47iLi5
 product_v2:
   - id: d0a3eab4-7b10-4d96-a71e-6c0f8e7b7c87
     internal-label: CX Enterprise
-source-git-commit: 062f7f55aafbbe5999c1a0d31ddea542f9b4b75d
+source-git-commit: 77c68f4582cea830886d74a9834a73690a7f377e
 workflow-type: tm+mt
-source-wordcount: '5480'
+source-wordcount: '5559'
 ht-degree: 37%
 ---
 # 活動概觀
@@ -428,6 +428,8 @@ ht-degree: 37%
 
 此外，您可以設定對象的資料有效期。 資料到期日決定對象會籍到期的天數。 資料到期日可介於1到3650天（10年）之間。 預設情況下，此值設定為30。
 
+儲存對象後，您可以使用外部對象API來更新外部對象的屬性，包括延長其資料到期日。 延長到期日，以便在目前的到期日之後保留對象資料。 如需詳細資訊，請參閱[更新外部對象](https://experienceleague.adobe.com/en/docs/experience-platform/segmentation/api/external-audiences#update-audience)以及[延長外部對象的資料有效期](https://experienceleague.adobe.com/en/docs/experience-platform/segmentation/api/external-audiences#extend-data-expiration)。
+
 +++
 
 #### 儲存欄位 {#save-fields}
@@ -515,7 +517,7 @@ ht-degree: 37%
 
 >[!IMPORTANT]
 >
->如果選取的資料集&#x200B;**未**&#x200B;啟用更新插入，資料將會被&#x200B;**取代**。 若要瞭解如何為資料集啟用更新插入，請閱讀[啟用更新插入指南](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/catalog/datasets/enable-upsert)。
+>如果選取的資料集&#x200B;**未**&#x200B;啟用更新插入，資料將會被&#x200B;**取代**。 若要瞭解如何為資料集啟用更新插入，請閱讀[啟用更新插入指南](https://experienceleague.adobe.com/en/docs/experience-platform/catalog/datasets/enable-upsert)。
 
 將&#x200B;**[!UICONTROL 儲存欄位]**&#x200B;活動新增至撰寫後，您可以為該活動加上標籤，並選取您要使用的Adobe Experience Platform結構描述。 此結構描述可以是標準結構描述或關聯結構描述。
 
