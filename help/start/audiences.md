@@ -7,10 +7,10 @@ TQID: https://experienceleague.adobe.com/SWOFxsQrWwsWdyiaxZP2H3XuX-E0PfRu2C5zZtX
 product_v2:
   - id: d0a3eab4-7b10-4d96-a71e-6c0f8e7b7c87
     internal-label: CX Enterprise
-source-git-commit: d0741e5bb922248bab2ef137570b34c1a2d8b16d
+source-git-commit: 5e66aa3192f15062517a2398f87212c7e7c94622
 workflow-type: tm+mt
-source-wordcount: '326'
-ht-degree: 100%
+source-wordcount: '388'
+ht-degree: 84%
 ---
 # 使用客群 {#gs-audiences}
 
@@ -27,6 +27,16 @@ Experience Platform 聯合客群構成可讓您[建立構成](../compositions/ho
 在執行構成後，產生的客群將作為外部客群儲存在 Adobe Experience Platform 中，並可用於 Adobe Real-Time Customer Data Platform 和/或 Adobe Journey Optimizer。
 
 您可以在 Adobe Experience Platform 支援的任何目的地上啟用這些客群。 了解如何在 [Adobe Experience Platform](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/destinations/home){target="_blank"} 中使用目的地
+
+>[!IMPORTANT]
+>
+>在您使用同盟對象構成建立對象之前，請確定資料倉儲中的來源資料符合資料衛生要求。 來源資料中不支援的字元，可能會導致Audience Portal中的對象建立失敗。
+>
+>不支援的字元範例包括：
+>* 反斜線(`\`)
+>* 值中的雙引號(`"`)
+>* 雙引號後接逗號(`"",`)，例如： `""Nation Wide Financial"", Investment`
+>* 控制字元，例如`\u0000`和`\u0002`
 
 >[!NOTE]
 >
