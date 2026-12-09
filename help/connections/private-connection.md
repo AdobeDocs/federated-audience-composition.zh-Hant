@@ -1,13 +1,11 @@
 ---
 title: 使用私人連線來連線到同盟對象構成
 description: 瞭解如何使用私人連線來設定並連線至同盟對象構成。 這包括PrivateLink或站台對站台VPN。
-source-git-commit: c4096e842caf383dee2e43bc80e18e1ac2036faf
+source-git-commit: 859e692aa812cd1784b0aeeeb1002b6ec7beada0
 workflow-type: tm+mt
-source-wordcount: '1634'
-ht-degree: 0%
-
+source-wordcount: '1600'
+ht-degree: 1%
 ---
-
 
 # 與同盟對象構成的私人連線
 
@@ -146,8 +144,10 @@ Adobe建立Azure私人端點後，您就可以取得私人端點資源ID。 現�
 
 若要與Google Big Query連線，您必須先建立Google Cloud Platform High Availability VPN閘道和雲端路由器。
 
-設定GCP HA VPN閘道和雲端路由器後，請與您的Adobe客戶服務代表共用下列詳細資料： **GCP HA VPN閘道**、**私人服務連線(PSC) IP**&#x200B;以及&#x200B;**自治系統號碼(ASN)**。
+設定GCP HA VPN閘道和雲端路由器後，請與Adobe客戶服務代表分享下列詳細資訊：
 
-有了這些詳細資訊，Adobe可以建立您的連線所需的VPN通道。 建立VPN通道後，Adobe會提供&#x200B;**VPN通道公用和私用IP位址**、**預先共用金鑰**&#x200B;以及&#x200B;**自治系統號碼**。
+* GCP HA VPN閘道詳細資料
+* 私人服務連線(PSC) IP位址
+* 自治系統編號(ASN)
 
-您現在可以在Google Cloud Platform帳戶中設定VPN通道。 如需詳細資訊，請閱讀[建立HA VPN連線指南](https://docs.cloud.google.com/network-connectivity/docs/vpn/tutorials/create-ha-vpn-connections-google-cloud-aws)。
+您現在可以在Google Cloud Platform帳戶中設定VPN通道。 如需詳細資訊，請參閱有關[建立HA VPN連線指南](https://docs.cloud.google.com/network-connectivity/docs/vpn/tutorials/create-ha-vpn-connections-google-cloud-aws)的Google Cloud檔案。
